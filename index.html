@@ -1,0 +1,75 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Password Generator Widget</title>
+    <link rel="stylesheet" href="styles.css">
+</head>
+<body>
+    <div class="widget">
+        <div class="password-display">
+            <div class="password-text" id="passwordDisplay">Click Generate</div>
+            <button class="copy-btn" id="copyBtn" title="Copy password">📋</button>
+        </div>
+
+        <div class="section">
+            <div class="section-title">Length</div>
+            <div class="length-control">
+                <label class="length-label">Length</label>
+                <input type="range" id="lengthSlider" class="length-slider" min="1" max="128" value="20">
+                <span class="length-value" id="lengthValue">20</span>
+            </div>
+        </div>
+
+        <div class="section">
+            <div class="section-title">Characters</div>
+            <div class="character-grid">
+                <div class="checkbox-item">
+                    <input type="checkbox" id="lowercase" checked>
+                    <label for="lowercase">Lowercase</label>
+                </div>
+                <div class="checkbox-item">
+                    <input type="checkbox" id="uppercase" checked>
+                    <label for="uppercase">Uppercase</label>
+                </div>
+                <div class="checkbox-item">
+                    <input type="checkbox" id="numbers" checked>
+                    <label for="numbers">Numbers</label>
+                </div>
+                <div class="checkbox-item">
+                    <input type="checkbox" id="symbols" checked>
+                    <label for="symbols">Symbols</label>
+                </div>
+            </div>
+        </div>
+
+        <div class="section">
+            <div class="section-title">Options</div>
+            <div class="option-grid">
+                <div class="option-item">
+                    <input type="checkbox" id="noSimilar">
+                    <label for="noSimilar">No Similar</label>
+                </div>
+                <div class="option-item">
+                    <input type="checkbox" id="noRepeat">
+                    <label for="noRepeat">No Repeat</label>
+                </div>
+                <div class="option-item">
+                    <input type="checkbox" id="noSequence">
+                    <label for="noSequence">No Sequence</label>
+                </div>
+                <div class="option-item">
+                    <input type="checkbox" id="letterFirst">
+                    <label for="letterFirst">Letter First</label>
+                </div>
+            </div>
+        </div>
+
+        <button class="generate-btn" id="generateBtn">Generate</button>
+        <div class="error-message" id="errorMessage"></div>
+    </div>
+
+    <script src="script.js"></script>
+</body>
+</html>
